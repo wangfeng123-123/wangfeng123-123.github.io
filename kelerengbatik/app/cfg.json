@@ -1,17 +1,17 @@
 {
   "enabled": true,
   "af_dev_key": "",
-  "adjust_app_token": "",
+  "adjust_app_token": "juxs94nq09vk",
   "adjust_env": "production",
   "adjust_events": {
-    "login": "",
-    "logout": "",
-    "registerClick": "",
-    "register": "",
-    "rechargeClick": "",
-    "firstrecharge": "",
-    "recharge": "",
-    "enterGame": ""
+    "login": "5j6991",
+    "logout": "elctsh",
+    "registerClick": "3wvuct",
+    "register": "u9d1rl",
+    "rechargeClick": "c2wjjm",
+    "firstrecharge": "wy5iuf",
+    "recharge": "9j7ly3",
+    "enterGame": "prlfg0"
   },
   "certs": []
 }
